@@ -2,20 +2,19 @@
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="__I_Spy_Animation_Control" preserve="all" />
     <type fullname="ActivitiesData" preserve="all" />
-    <type fullname="ActivityInfoButton" preserve="all" />
     <type fullname="ActivityInfoComponent" preserve="all" />
     <type fullname="ActivityListPanel" preserve="all" />
     <type fullname="ActivityReplaceToggle" preserve="all" />
-    <type fullname="ActivitySelectionController" preserve="all" />
     <type fullname="ActivitySpawner" preserve="all" />
     <type fullname="AiDialogueLevelIcon" preserve="all" />
-    <type fullname="AiRacerDriver" preserve="all" />
+    <type fullname="AIDialogueMapIcon" preserve="all" />
     <type fullname="AnchorGameObject" preserve="all" />
     <type fullname="AnimalFactory" preserve="all" />
     <type fullname="AnimalHelpButton" preserve="all" />
     <type fullname="AnimalSideBannerController" preserve="all" />
     <type fullname="AnimalsInfo" preserve="all" />
     <type fullname="AnimationBoundScript" preserve="all" />
+    <type fullname="AnimationControl" preserve="all" />
     <type fullname="AnimationController" preserve="all" />
     <type fullname="AnimationEventsCallBack" preserve="all" />
     <type fullname="animationTargetScript" preserve="all" />
@@ -29,7 +28,10 @@
     <type fullname="Audiobook" preserve="all" />
     <type fullname="AudiobookPage" preserve="all" />
     <type fullname="AudiobookParagraph" preserve="all" />
-    <type fullname="AvatarDrag" preserve="all" />
+    <type fullname="AuthLoginButton" preserve="all" />
+    <type fullname="AutoSizeLayoutScrollFlow" preserve="all" />
+    <type fullname="AvatarBuilder" preserve="all" />
+    <type fullname="AvatarBuilderEffectController" preserve="all" />
     <type fullname="BackgroundMusic" preserve="all" />
     <type fullname="BalloonMovement" preserve="all" />
     <type fullname="Base.CameraFitter.CameraSmartFitter" preserve="all" />
@@ -43,7 +45,6 @@
     <type fullname="BubbleHandler" preserve="all" />
     <type fullname="BubbleMotion" preserve="all" />
     <type fullname="BulletCollisionScript" preserve="all" />
-    <type fullname="CameraRefocusButton" preserve="all" />
     <type fullname="CameraSizeFit" preserve="all" />
     <type fullname="CameraViewportHandler" preserve="all" />
     <type fullname="CanvasHandler" preserve="all" />
@@ -54,15 +55,24 @@
     <type fullname="CentralSceneController" preserve="all" />
     <type fullname="CFX_AutoDestructShuriken" preserve="all" />
     <type fullname="CFX_LightIntensityFade" preserve="all" />
+    <type fullname="ChangeSortingGroupOrder" preserve="all" />
     <type fullname="CharacterAnimationsHandler" preserve="all" />
+    <type fullname="CharacterAnimatorEvents" preserve="all" />
     <type fullname="CharacterOnCarPositioner" preserve="all" />
     <type fullname="CharacterSpriteResolver" preserve="all" />
+    <type fullname="CharactersRepository" preserve="all" />
     <type fullname="CheckOverlap" preserve="all" />
     <type fullname="ChoiceClick" preserve="all" />
+    <type fullname="CinematicEventsInvoker" preserve="all" />
+    <type fullname="CivilizationIsland" preserve="all" />
+    <type fullname="CivilizationIslandIcon" preserve="all" />
+    <type fullname="CivilizationsRepository" preserve="all" />
+    <type fullname="ClassButton" preserve="all" />
     <type fullname="ClickHandeler" preserve="all" />
     <type fullname="ClickHandler" preserve="all" />
     <type fullname="ClipRectToTarget" preserve="all" />
     <type fullname="ClothClickHandeler" preserve="all" />
+    <type fullname="Clothes_Display" preserve="all" />
     <type fullname="ClothesData" preserve="all" />
     <type fullname="CloudsManager" preserve="all" />
     <type fullname="CoinsCounter" preserve="all" />
@@ -75,7 +85,6 @@
     <type fullname="com.kideo.audiobook.AudiobookPlayer" preserve="all" />
     <type fullname="com.kideo.audiobook.AudiobookPlayerControlsPanel" preserve="all" />
     <type fullname="com.kideo.audiobook.AudiobookRepo" preserve="all" />
-    <type fullname="com.kideo.gameinfra.animation.AnimationsCollection" preserve="all" />
     <type fullname="com.kideo.gameinfra.animation.AnimatorParameterSetter" preserve="all" />
     <type fullname="com.kideo.gameinfra.controls.MultiValueToggle" preserve="all" />
     <type fullname="com.kideo.gameinfra.Dialogue.AIDialogueSceneController" preserve="all" />
@@ -92,9 +101,12 @@
     <type fullname="com.kideo.gameinfra.Dialogue.LipSyncResolver" preserve="all" />
     <type fullname="com.kideo.gameinfra.Dialogue.VoiceWaveBars" preserve="all" />
     <type fullname="com.kideo.gameinfra.text.SyntaxHighlighter.SyntaxHighlighter" preserve="all" />
+    <type fullname="com.kideo.kideoland.CharacterInfo" preserve="all" />
+    <type fullname="com.kideo.learn.english.ActivitiesPool" preserve="all" />
     <type fullname="com.kideo.learn.english.ActivityBaseManager" preserve="all" />
     <type fullname="com.kideo.learn.english.ActivityController" preserve="all" />
     <type fullname="com.kideo.learn.english.ActivityGeoInitializer" preserve="all" />
+    <type fullname="com.kideo.learn.english.ActivityGeoRepository" preserve="all" />
     <type fullname="com.kideo.learn.english.ActivityIntroManager" preserve="all" />
     <type fullname="com.kideo.learn.english.AnimationEventController" preserve="all" />
     <type fullname="com.kideo.learn.english.AnimationMapping" preserve="all" />
@@ -112,12 +124,11 @@
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DItemFlyEffect" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DKippah" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DOptionButton" preserve="all" />
+    <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DOwnSpot" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DPortrait" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DRenderQuality" preserve="all" />
-    <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DShopLayout" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DStage" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DStageAmbient" preserve="all" />
-    <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DStageAtlas" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTheme" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DThemeButton" preserve="all" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DThemedGraphic" preserve="all" />
@@ -139,9 +150,6 @@
     <type fullname="com.kideo.learn.english.Brickout.BrickOutGameUI" preserve="all" />
     <type fullname="com.kideo.learn.english.Brickout.BrickOutPaddle" preserve="all" />
     <type fullname="com.kideo.learn.english.Brickout.BrickWord" preserve="all" />
-    <type fullname="com.kideo.learn.english.BridgeCard" preserve="all" />
-    <type fullname="com.kideo.learn.english.BridgeLetterCard" preserve="all" />
-    <type fullname="com.kideo.learn.english.BridgeLettersRound" preserve="all" />
     <type fullname="com.kideo.learn.english.BubblesActivityManagerScript" preserve="all" />
     <type fullname="com.kideo.learn.english.BubblesGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.ContextAudioTypingQuiz" preserve="all" />
@@ -156,7 +164,10 @@
     <type fullname="com.kideo.learn.english.CrossWordToFindManager" preserve="all" />
     <type fullname="com.kideo.learn.english.CrosswordTouchPanelHandler" preserve="all" />
     <type fullname="com.kideo.learn.english.CupTournament.GroupMemberListEntry" preserve="all" />
+    <type fullname="com.kideo.learn.english.CupTournament.TournamentActivitiesView" preserve="all" />
+    <type fullname="com.kideo.learn.english.CupTournament.TournamentGameCard" preserve="all" />
     <type fullname="com.kideo.learn.english.CupTournament.TournamentGroupMembersPanel" preserve="all" />
+    <type fullname="com.kideo.learn.english.CupTournament.TournamentLeaderboardRow" preserve="all" />
     <type fullname="com.kideo.learn.english.CupTournament.UsersListView" preserve="all" />
     <type fullname="com.kideo.learn.english.DailyGames.DailyGamesFinalFeedback" preserve="all" />
     <type fullname="com.kideo.learn.english.DayNightActivityManagement" preserve="all" />
@@ -165,17 +176,11 @@
     <type fullname="com.kideo.learn.english.DocumentSubTaskCell" preserve="all" />
     <type fullname="com.kideo.learn.english.DraggableLineRenderer" preserve="all" />
     <type fullname="com.kideo.learn.english.DragHandler" preserve="all" />
-    <type fullname="com.kideo.learn.english.EggController" preserve="all" />
-    <type fullname="com.kideo.learn.english.EggsActivityManager" preserve="all" />
-    <type fullname="com.kideo.learn.english.EggsBasketController" preserve="all" />
-    <type fullname="com.kideo.learn.english.EggsLetterBox" preserve="all" />
-    <type fullname="com.kideo.learn.english.EggsWordPanel" preserve="all" />
     <type fullname="com.kideo.learn.english.EnglishFishermanActivityScene" preserve="all" />
     <type fullname="com.kideo.learn.english.EnglishTurtleIslandActivityScene" preserve="all" />
     <type fullname="com.kideo.learn.english.Events.EventCard" preserve="all" />
     <type fullname="com.kideo.learn.english.Events.EventsSceneController" preserve="all" />
     <type fullname="com.kideo.learn.english.Events.EventTopLayer" preserve="all" />
-    <type fullname="com.kideo.learn.english.Events.PretestButton" preserve="all" />
     <type fullname="com.kideo.learn.english.Feedback.FeedbackPopup" preserve="all" />
     <type fullname="com.kideo.learn.english.Feedback.FeedbackResultsRow" preserve="all" />
     <type fullname="com.kideo.learn.english.FeedbackHandler" preserve="all" />
@@ -183,13 +188,6 @@
     <type fullname="com.kideo.learn.english.FillMissingTest" preserve="all" />
     <type fullname="com.kideo.learn.english.FillMissingWord" preserve="all" />
     <type fullname="com.kideo.learn.english.FishermanBaseManager" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingClam" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingDolphin" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingFrostBolt" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingPayload" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingPowerButton" preserve="all" />
-    <type fullname="com.kideo.learn.english.FishingShark" preserve="all" />
-    <type fullname="com.kideo.learn.english.FoxTapReplay" preserve="all" />
     <type fullname="com.kideo.learn.english.Frogger.Frogger" preserve="all" />
     <type fullname="com.kideo.learn.english.Frogger.FroggerActivityManagement" preserve="all" />
     <type fullname="com.kideo.learn.english.Frogger.FroggerAnimationHandler" preserve="all" />
@@ -197,13 +195,8 @@
     <type fullname="com.kideo.learn.english.Frogger.FroggerEnemy" preserve="all" />
     <type fullname="com.kideo.learn.english.Frogger.FroggerGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.Frogger.FroggerPlatform" preserve="all" />
-    <type fullname="com.kideo.learn.english.GameModes.GameModeSpecificControl" preserve="all" />
     <type fullname="com.kideo.learn.english.GeneralAnimationMapping" preserve="all" />
     <type fullname="com.kideo.learn.english.GridLayoutController" preserve="all" />
-    <type fullname="com.kideo.learn.english.GuestTestsByGrade" preserve="all" />
-    <type fullname="com.kideo.learn.english.HangingBridgeLettersActivity" preserve="all" />
-    <type fullname="com.kideo.learn.english.HangingBridgeLettersManager" preserve="all" />
-    <type fullname="com.kideo.learn.english.HangingBridgeManager" preserve="all" />
     <type fullname="com.kideo.learn.english.ImageSubTaskCell" preserve="all" />
     <type fullname="com.kideo.learn.english.LaserController" preserve="all" />
     <type fullname="com.kideo.learn.english.LeaderBoard.LessonLBButton" preserve="all" />
@@ -212,8 +205,6 @@
     <type fullname="com.kideo.learn.english.LeaderBoard.VTLeaderBoardEntry" preserve="all" />
     <type fullname="com.kideo.learn.english.LeaderBoard.VTLeaderBoardManager" preserve="all" />
     <type fullname="com.kideo.learn.english.LenearTimerScript" preserve="all" />
-    <type fullname="com.kideo.learn.english.LetterFishingManager" preserve="all" />
-    <type fullname="com.kideo.learn.english.LetterFishingStage" preserve="all" />
     <type fullname="com.kideo.learn.english.LetterGridSelectionEntry" preserve="all" />
     <type fullname="com.kideo.learn.english.LetterGridSelectionGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.LetterImagesTest" preserve="all" />
@@ -249,10 +240,7 @@
     <type fullname="com.kideo.learn.english.NewMap.EventMapController" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.LessonLevelIcon" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.Map" preserve="all" />
-    <type fullname="com.kideo.learn.english.NewMap.MapAwardAnimation" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.MapAwardController" preserve="all" />
-    <type fullname="com.kideo.learn.english.NewMap.MapAwardMultipleSprites" preserve="all" />
-    <type fullname="com.kideo.learn.english.NewMap.MapController" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.MapSection" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.TestLevelIcon" preserve="all" />
     <type fullname="com.kideo.learn.english.NewMap.UILevelTether" preserve="all" />
@@ -271,8 +259,6 @@
     <type fullname="com.kideo.learn.english.QuizFeedbackHeader" preserve="all" />
     <type fullname="com.kideo.learn.english.QuizWordButton" preserve="all" />
     <type fullname="com.kideo.learn.english.QuizWordToggle" preserve="all" />
-    <type fullname="com.kideo.learn.english.RacerActivityManagement" preserve="all" />
-    <type fullname="com.kideo.learn.english.RacerGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.RadarActivityManagement" preserve="all" />
     <type fullname="com.kideo.learn.english.RadarController" preserve="all" />
     <type fullname="com.kideo.learn.english.RadarDetectionArea" preserve="all" />
@@ -294,9 +280,9 @@
     <type fullname="com.kideo.learn.english.SortingActivityManagment" preserve="all" />
     <type fullname="com.kideo.learn.english.SortingRound" preserve="all" />
     <type fullname="com.kideo.learn.english.SpeechRecognitionStatus" preserve="all" />
-    <type fullname="com.kideo.learn.english.SpiderWebRescueManager" preserve="all" />
     <type fullname="com.kideo.learn.english.StickerBook.StickerAwardFlow" preserve="all" />
     <type fullname="com.kideo.learn.english.StickerBook.StickerCatalog" preserve="all" />
+    <type fullname="com.kideo.learn.english.StickerBook.StickerCollectTarget" preserve="all" />
     <type fullname="com.kideo.learn.english.StickerBook.StickerPackagePresenter" preserve="all" />
     <type fullname="com.kideo.learn.english.SubTaskFeedback" preserve="all" />
     <type fullname="com.kideo.learn.english.SwapTestLetter" preserve="all" />
@@ -305,7 +291,9 @@
     <type fullname="com.kideo.learn.english.TabsController" preserve="all" />
     <type fullname="com.kideo.learn.english.TaskCell" preserve="all" />
     <type fullname="com.kideo.learn.english.TaskManager" preserve="all" />
+    <type fullname="com.kideo.learn.english.TaskManagerInitializer" preserve="all" />
     <type fullname="com.kideo.learn.english.TestsManager" preserve="all" />
+    <type fullname="com.kideo.learn.english.TestsPrefabsManager" preserve="all" />
     <type fullname="com.kideo.learn.english.TetrisActivityManager" preserve="all" />
     <type fullname="com.kideo.learn.english.TetrisGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.TetrisIntro" preserve="all" />
@@ -320,21 +308,12 @@
     <type fullname="com.kideo.learn.english.TurtleIslandBaseManager" preserve="all" />
     <type fullname="com.kideo.learn.english.TurtleIslandGameManager" preserve="all" />
     <type fullname="com.kideo.learn.english.TurtleScript" preserve="all" />
-    <type fullname="com.kideo.learn.english.UserView.UserViewHandler" preserve="all" />
-    <type fullname="com.kideo.learn.english.VendingMachineController" preserve="all" />
     <type fullname="com.kideo.learn.english.VideoSubTaskCell" preserve="all" />
-    <type fullname="com.kideo.learn.english.VocaTapReplay" preserve="all" />
     <type fullname="com.kideo.learn.english.VoiceControl" preserve="all" />
     <type fullname="com.kideo.learn.english.VoiceSubTaskCell" preserve="all" />
-    <type fullname="com.kideo.learn.english.WebCard" preserve="all" />
     <type fullname="com.kideo.learn.english.WordAudioObject" preserve="all" />
     <type fullname="com.kideo.learn.english.WordAudioShape" preserve="all" />
     <type fullname="com.kideo.learn.english.WordAudioTest" preserve="all" />
-    <type fullname="com.kideo.learn.english.WordFactoryCard" preserve="all" />
-    <type fullname="com.kideo.learn.english.WordFactoryConveyorController" preserve="all" />
-    <type fullname="com.kideo.learn.english.WordFactoryCrateController" preserve="all" />
-    <type fullname="com.kideo.learn.english.WordFactoryManager" preserve="all" />
-    <type fullname="com.kideo.learn.english.WordFactorySlot" preserve="all" />
     <type fullname="com.kideo.learn.english.WordMeaningObject" preserve="all" />
     <type fullname="com.kideo.learn.english.WordMeaningShape" preserve="all" />
     <type fullname="com.kideo.learn.english.WordMeaningTest" preserve="all" />
@@ -351,10 +330,15 @@
     <type fullname="ControlsOverlay" preserve="all" />
     <type fullname="ControlsOverlayPositioner" preserve="all" />
     <type fullname="CountDownTimer" preserve="all" />
+    <type fullname="CountrySelectButton" preserve="all" />
+    <type fullname="CountrySelectController" preserve="all" />
     <type fullname="CreateRoomPanelController" preserve="all" />
     <type fullname="CreateWordsTemplate" preserve="all" />
     <type fullname="CrosswordMissedWords" preserve="all" />
     <type fullname="CrossWords.CrossWordsGenerator" preserve="all" />
+    <type fullname="CutsceneController" preserve="all" />
+    <type fullname="CutsceneDialogueManager" preserve="all" />
+    <type fullname="CutScenesRepository" preserve="all" />
     <type fullname="DailyActivitiesController" preserve="all" />
     <type fullname="DailyGameSelectionButton" preserve="all" />
     <type fullname="DailyGamesResultRow" preserve="all" />
@@ -364,8 +348,11 @@
     <type fullname="DescriptionSubtask" preserve="all" />
     <type fullname="DescriptionTask" preserve="all" />
     <type fullname="DevTestToolController" preserve="all" />
+    <type fullname="DialogueEntry" preserve="all" />
     <type fullname="DialogueEntryOptionsRecorder" preserve="all" />
     <type fullname="DialogueLevelIcon" preserve="all" />
+    <type fullname="DialogueMapIcon" preserve="all" />
+    <type fullname="DialoguePanel" preserve="all" />
     <type fullname="DialogueSelectionButton" preserve="all" />
     <type fullname="DocumentSubtask" preserve="all" />
     <type fullname="DragDrop" preserve="all" />
@@ -375,9 +362,11 @@
     <type fullname="Drawing.Fusion.DrawingNetworkHandler" preserve="all" />
     <type fullname="Drawing.InputHandler" preserve="all" />
     <type fullname="DrawinHostBridgeSO" preserve="all" />
+    <type fullname="DraWinPlayOnlineTitle" preserve="all" />
     <type fullname="DynamicGrid" preserve="all" />
     <type fullname="DynamicSplitViewText" preserve="all" />
     <type fullname="EggController" preserve="all" />
+    <type fullname="EmailSignup" preserve="all" />
     <type fullname="EntranceEffect" preserve="all" />
     <type fullname="EventAssetsRepo" preserve="all" />
     <type fullname="ExtraWordEntryNew" preserve="all" />
@@ -403,7 +392,6 @@
     <type fullname="GameInfra.Broadcast.BroadcastPresenter" preserve="all" />
     <type fullname="GameInfra.GuestModeConfig" preserve="all" />
     <type fullname="GameInfra.GuestModeHandler" preserve="all" />
-    <type fullname="GameInfra.LeaderBoard.LeaderBoardEntryInfo" preserve="all" />
     <type fullname="GameInfra.LeaderBoard.LeaderBoardTab" preserve="all" />
     <type fullname="GameInfra.ParentControll" preserve="all" />
     <type fullname="GameInProgressPanelController" preserve="all" />
@@ -422,9 +410,8 @@
     <type fullname="HelpPopUpHandler" preserve="all" />
     <type fullname="HoldToDrag" preserve="all" />
     <type fullname="HorizontalLayoutLangHandler" preserve="all" />
+    <type fullname="ImagePulser" preserve="all" />
     <type fullname="ImageSubtask" preserve="all" />
-    <type fullname="ImageWithAudioChoices" preserve="all" />
-    <type fullname="ImageWithAudioChoicesQuestion" preserve="all" />
     <type fullname="IndieStudio.EnglishTracingBook.Game.AudioSources" preserve="all" />
     <type fullname="IndieStudio.EnglishTracingBook.Game.BlackArea" preserve="all" />
     <type fullname="IndieStudio.EnglishTracingBook.Game.Booster" preserve="all" />
@@ -455,10 +442,13 @@
     <type fullname="IndieStudio.EnglishTracingBook.Utility.SingletonManager" preserve="all" />
     <type fullname="IndieStudio.EnglishTracingBook.Utility.TransformScale" preserve="all" />
     <type fullname="InputFieldController" preserve="all" />
-    <type fullname="IslandsMapController" preserve="all" />
+    <type fullname="InstuctionInitializer" preserve="all" />
     <type fullname="ISpyActivityManagment" preserve="all" />
     <type fullname="ISpyGameManager" preserve="all" />
     <type fullname="ISpyLevelGenerator" preserve="all" />
+    <type fullname="ItemCostTag" preserve="all" />
+    <type fullname="ItemsCostManager" preserve="all" />
+    <type fullname="ItemsCostsData" preserve="all" />
     <type fullname="JoinRoomPanelController" preserve="all" />
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.AudioManager" preserve="all" />
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.ColorPicker" preserve="all" />
@@ -492,20 +482,29 @@
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.ThemeElement" preserve="all" />
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.ThemeManager" preserve="all" />
     <type fullname="KeyboardShiftButton" preserve="all" />
+    <type fullname="KideoLandAvatar3DStandInFrame" preserve="all" />
+    <type fullname="KideoLandHead2HeadSearchTexts" preserve="all" />
+    <type fullname="KideoLandHead2HeadWordList" preserve="all" />
+    <type fullname="KideoLandMapController" preserve="all" />
+    <type fullname="KideoLandPodiumFooting" preserve="all" />
+    <type fullname="KideoLandRowHeadSprite" preserve="all" />
+    <type fullname="KideoLandStartSceneController" preserve="all" />
+    <type fullname="KideoLandStartSceneProfileName" preserve="all" />
     <type fullname="KKSpeech.SpeechRecognizerListener" preserve="all" />
+    <type fullname="LandingPageController" preserve="all" />
     <type fullname="LastAttemptPopup" preserve="all" />
     <type fullname="LBActivityIcon" preserve="all" />
     <type fullname="LBLevelsCompletionController" preserve="all" />
     <type fullname="LBTestIcon" preserve="all" />
     <type fullname="LeaderboardController" preserve="all" />
     <type fullname="LeafSettings" preserve="all" />
-    <type fullname="LeanTween" preserve="all" />
     <type fullname="LenearLifeScript" preserve="all" />
     <type fullname="LetterController" preserve="all" />
     <type fullname="LettersAssetsData" preserve="all" />
     <type fullname="LettersSpawner" preserve="all" />
     <type fullname="LettersSpritesDataScriptableObject" preserve="all" />
     <type fullname="LetterWordListPanel" preserve="all" />
+    <type fullname="LevelMapIcon" preserve="all" />
     <type fullname="LifeBarScript" preserve="all" />
     <type fullname="LoadingPanel" preserve="all" />
     <type fullname="LocalizedText" preserve="all" />
@@ -517,6 +516,8 @@
     <type fullname="Managers.MainManager" preserve="all" />
     <type fullname="Managers.MainMenuManager" preserve="all" />
     <type fullname="ManageSpriteScale" preserve="all" />
+    <type fullname="Map" preserve="all" />
+    <type fullname="MapCharacterController" preserve="all" />
     <type fullname="MapPool" preserve="all" />
     <type fullname="MatchCurveGraphic" preserve="all" />
     <type fullname="MatchItemButton" preserve="all" />
@@ -524,7 +525,6 @@
     <type fullname="MatchRowLayout" preserve="all" />
     <type fullname="MatchSubtask" preserve="all" />
     <type fullname="MenuPanel" preserve="all" />
-    <type fullname="MicAnimationHandler" preserve="all" />
     <type fullname="MoleController" preserve="all" />
     <type fullname="MonkeyPartClick" preserve="all" />
     <type fullname="MonthlyStarsController" preserve="all" />
@@ -532,7 +532,6 @@
     <type fullname="MovingBoards" preserve="all" />
     <type fullname="MultipleChoicesTask" preserve="all" />
     <type fullname="MultipleChoiceSubtask" preserve="all" />
-    <type fullname="NativeLanguageModeHandler" preserve="all" />
     <type fullname="Network.ConnectionWatcher" preserve="all" />
     <type fullname="Network.GameMainManager" preserve="all" />
     <type fullname="Network.GameNetworkHandler" preserve="all" />
@@ -542,11 +541,19 @@
     <type fullname="Network.NetworkPlayerManager" preserve="all" />
     <type fullname="Network.StickerNetworkHandler" preserve="all" />
     <type fullname="NewClickableKeyboard" preserve="all" />
+    <type fullname="NewLoginController" preserve="all" />
+    <type fullname="NewLoginTransitionController" preserve="all" />
     <type fullname="NewMemoryAreaHandler" preserve="all" />
+    <type fullname="NewProfileCreationController" preserve="all" />
+    <type fullname="NewSubscriptionController" preserve="all" />
     <type fullname="NotificationIndicator" preserve="all" />
+    <type fullname="OauthLogin" preserve="all" />
+    <type fullname="OpeningScreenController" preserve="all" />
+    <type fullname="OpenScreenPlayer" preserve="all" />
     <type fullname="OrderWordsSubtask" preserve="all" />
     <type fullname="OrthographicCameraScript" preserve="all" />
     <type fullname="PackageController" preserve="all" />
+    <type fullname="PackagesToggleSelection" preserve="all" />
     <type fullname="PageNumber" preserve="all" />
     <type fullname="PanAndZoom" preserve="all" />
     <type fullname="ParashootAreaHandler" preserve="all" />
@@ -555,30 +562,34 @@
     <type fullname="PathCreation.Examples.PathPlacer" preserve="all" />
     <type fullname="PictureInfo" preserve="all" />
     <type fullname="PipeJunctionObject" preserve="all" />
+    <type fullname="PlatformSpecificControl" preserve="all" />
     <type fullname="Player.NewPlayerData" preserve="all" />
     <type fullname="Player.NewPlayerSpawner" preserve="all" />
     <type fullname="PlayerCardController" preserve="all" />
     <type fullname="PlayerController" preserve="all" />
     <type fullname="PlayerInfoPanel" preserve="all" />
-    <type fullname="PlayerMovement" preserve="all" />
-    <type fullname="PlayerRacerDriver" preserve="all" />
     <type fullname="PlayersTableController" preserve="all" />
-    <type fullname="PlayPauseAudioButton" preserve="all" />
     <type fullname="Podium" preserve="all" />
     <type fullname="PointsOrderingPositioner" preserve="all" />
     <type fullname="PopupEffect" preserve="all" />
     <type fullname="PreviewCloser" preserve="all" />
     <type fullname="PreviewShower" preserve="all" />
+    <type fullname="PrivacyPolicyPanel" preserve="all" />
+    <type fullname="ProfileLanguageSelection" preserve="all" />
+    <type fullname="ProfileNameSelection" preserve="all" />
+    <type fullname="ProfilesEndPageController" preserve="all" />
+    <type fullname="ProfilesPanelController" preserve="all" />
+    <type fullname="ProfileTogglesSelection" preserve="all" />
+    <type fullname="ProfileViewButton" preserve="all" />
     <type fullname="ProgressBar" preserve="all" />
     <type fullname="ProgressbarScript" preserve="all" />
     <type fullname="ProgressBarWithMarkers" preserve="all" />
     <type fullname="PuzzlePiece" preserve="all" />
-    <type fullname="RacerLetterController" preserve="all" />
     <type fullname="RaceRoute" preserve="all" />
-    <type fullname="RacerPathImageFiller" preserve="all" />
-    <type fullname="RacerUIConfigration" preserve="all" />
-    <type fullname="Raft" preserve="all" />
+    <type fullname="Randomize_Animation_Starting_Time" preserve="all" />
     <type fullname="RCLevelIcon" preserve="all" />
+    <type fullname="ReadingComprehensionMapIcon" preserve="all" />
+    <type fullname="RegionToggle" preserve="all" />
     <type fullname="ReunionManager" preserve="all" />
     <type fullname="RigStructureBuilder" preserve="all" />
     <type fullname="RingsActivityManagement" preserve="all" />
@@ -590,7 +601,6 @@
     <type fullname="RoyalItemDisplayer" preserve="all" />
     <type fullname="RTLResponsiveLayout" preserve="all" />
     <type fullname="RTLResponsiveText" preserve="all" />
-    <type fullname="SafeAreaFitter" preserve="all" />
     <type fullname="ScaleBasedOnYPosition" preserve="all" />
     <type fullname="SceneController" preserve="all" />
     <type fullname="SceneNavigatorHandler" preserve="all" />
@@ -598,8 +608,10 @@
     <type fullname="ScreenEdgeColliders" preserve="all" />
     <type fullname="ScreenFadeEffect" preserve="all" />
     <type fullname="ScrollDragRelay" preserve="all" />
+    <type fullname="ScrollMechanic" preserve="all" />
     <type fullname="ScrollView" preserve="all" />
     <type fullname="SearchingOpponentPanelController" preserve="all" />
+    <type fullname="SelfLipSync" preserve="all" />
     <type fullname="SentenceCompletionQuiz" preserve="all" />
     <type fullname="SentenceCompletionStartActivity" preserve="all" />
     <type fullname="SentenceTranslationOpenningScene" preserve="all" />
@@ -608,26 +620,28 @@
     <type fullname="SetAnimationVariables" preserve="all" />
     <type fullname="SetArabicTextExample" preserve="all" />
     <type fullname="SetPlayerPrefsParameter" preserve="all" />
-    <type fullname="SettingsButton" preserve="all" />
     <type fullname="SettingsPopupController" preserve="all" />
     <type fullname="ShakeScript" preserve="all" />
     <type fullname="SharedObjectsController" preserve="all" />
-    <type fullname="SharkFollowPlayer" preserve="all" />
     <type fullname="SharksGamePlay" preserve="all" />
     <type fullname="SharksManagement" preserve="all" />
     <type fullname="SharksMap" preserve="all" />
     <type fullname="SharksMapManager" preserve="all" />
-    <type fullname="SharksRandomMovement" preserve="all" />
     <type fullname="SharkTrap" preserve="all" />
+    <type fullname="ShopLocalization" preserve="all" />
     <type fullname="ShopSpritesInfo" preserve="all" />
     <type fullname="ShuffledContextQuestion" preserve="all" />
     <type fullname="ShuffledContextTest" preserve="all" />
+    <type fullname="SimplifiedAnimationControl" preserve="all" />
+    <type fullname="SlotMachine" preserve="all" />
+    <type fullname="SlotMachineCard" preserve="all" />
+    <type fullname="SlotMachineSlot" preserve="all" />
     <type fullname="Smiles.ParentFitter" preserve="all" />
     <type fullname="SnakeController" preserve="all" />
     <type fullname="SnakeSoundManager" preserve="all" />
     <type fullname="SortingMonkeyController" preserve="all" />
+    <type fullname="SoundFXManager" preserve="all" />
     <type fullname="SoundRepositroy" preserve="all" />
-    <type fullname="SoundWavesController" preserve="all" />
     <type fullname="SpaceToFillWithWord" preserve="all" />
     <type fullname="SpawnLocationInfo" preserve="all" />
     <type fullname="Spider" preserve="all" />
@@ -640,7 +654,7 @@
     <type fullname="StartSceneButtonsHandler" preserve="all" />
     <type fullname="StartSceneController" preserve="all" />
     <type fullname="StartSoonPanelController" preserve="all" />
-    <type fullname="StoneHandler" preserve="all" />
+    <type fullname="SubscriptionButtonsController" preserve="all" />
     <type fullname="SubTaskFeedback" preserve="all" />
     <type fullname="SubtaskLayoutConfig" preserve="all" />
     <type fullname="SubtasksBuilder" preserve="all" />
@@ -651,25 +665,24 @@
     <type fullname="TaskNavigationBar" preserve="all" />
     <type fullname="TaskSubmitButton" preserve="all" />
     <type fullname="TaskWorkflowController" preserve="all" />
+    <type fullname="TeacherPanelController" preserve="all" />
     <type fullname="TestGameScript" preserve="all" />
+    <type fullname="TestMapIcon" preserve="all" />
     <type fullname="TestScoreEntery" preserve="all" />
-    <type fullname="TestsPrefabsManager" preserve="all" />
     <type fullname="TestsScoreFeedback" preserve="all" />
     <type fullname="TetrisAnimationManager" preserve="all" />
     <type fullname="TextMeshProOrdering" preserve="all" />
     <type fullname="TextSubtask" preserve="all" />
+    <type fullname="TextToggle" preserve="all" />
     <type fullname="Tile" preserve="all" />
     <type fullname="TileData" preserve="all" />
-    <type fullname="TimeBasedController" preserve="all" />
     <type fullname="Timer" preserve="all" />
     <type fullname="TMProWordPanel" preserve="all" />
     <type fullname="ToggleButtonGroup" preserve="all" />
-    <type fullname="ToggleGameObject" preserve="all" />
     <type fullname="ToggleHandler" preserve="all" />
     <type fullname="ToggleHandlerNew" preserve="all" />
     <type fullname="ToggleTextColor" preserve="all" />
     <type fullname="TosteButton" preserve="all" />
-    <type fullname="TouchPanelHandler" preserve="all" />
     <type fullname="TournamentInfoSlot" preserve="all" />
     <type fullname="TournamentLevel" preserve="all" />
     <type fullname="TournamentSceneController" preserve="all" />
@@ -677,8 +690,7 @@
     <type fullname="TournamentSelectionCanvas" preserve="all" />
     <type fullname="TournamentSummaryPanel" preserve="all" />
     <type fullname="TournamentTopLayer" preserve="all" />
-    <type fullname="Tracing" preserve="all" />
-    <type fullname="TrailsGameManager" preserve="all" />
+    <type fullname="TransformOffset" preserve="all" />
     <type fullname="TreasureIslandCategorySummary" preserve="all" />
     <type fullname="TriStateButton" preserve="all" />
     <type fullname="TurtleClickScript" preserve="all" />
@@ -728,7 +740,7 @@
     <type fullname="UnscrambleQuizManagment" preserve="all" />
     <type fullname="UserAwardCollection" preserve="all" />
     <type fullname="UserData" preserve="all" />
-    <type fullname="VendingMachineLight" preserve="all" />
+    <type fullname="UserEnglishLevelDescription" preserve="all" />
     <type fullname="VerticalCardCarousel" preserve="all" />
     <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.ReadingScorePanel" preserve="all" />
     <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.ReadingWordPopup" preserve="all" />
@@ -741,8 +753,11 @@
     <type fullname="VTActivitySlot" preserve="all" />
     <type fullname="VTWordConnectGenerator" preserve="all" />
     <type fullname="WavesMovement" preserve="all" />
+    <type fullname="WhiteSprites" preserve="all" />
     <type fullname="WinnerPanelController" preserve="all" />
     <type fullname="WordChipView" preserve="all" />
+    <type fullname="WordConnect.ExtraWordEntry" preserve="all" />
+    <type fullname="WordConnect.ExtraWordsHandler" preserve="all" />
     <type fullname="WordConnect.WordsConnect" preserve="all" />
     <type fullname="WordImage" preserve="all" />
     <type fullname="WordInfoBubble" preserve="all" />
@@ -751,7 +766,6 @@
     <type fullname="WordListButton" preserve="all" />
     <type fullname="WordListEntry" preserve="all" />
     <type fullname="WordListPanel" preserve="all" />
-    <type fullname="WordlistSceneController" preserve="all" />
     <type fullname="WordPanel" preserve="all" />
     <type fullname="WordsMatchingOpenningScene" preserve="all" />
     <type fullname="WordsMatchingQuiz" preserve="all" />
@@ -761,97 +775,76 @@
     <type fullname="WrapLayoutGroup" preserve="all" />
     <type fullname="WrongAnswerEffect" preserve="all" />
     <type fullname="YesNoPopup" preserve="all" />
-    <type fullname="CategoryColorsInfo" preserve="nothing" serialized="true" />
-    <type fullname="CategoryGroupInfo" preserve="nothing" serialized="true" />
-    <type fullname="ColorInfo" preserve="nothing" serialized="true" />
-    <type fullname="MapPool/MapPoolEntry" preserve="nothing" serialized="true" />
-    <type fullname="UIRefData/UITextElement" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.Dialogue.AIModel" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.Dialogue.CharacterAssets" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.Dialogue.Prompts" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.Dialogue.TextPricing" preserve="nothing" serialized="true" />
+    <type fullname="ActivityInfo" preserve="nothing" serialized="true" />
     <type fullname="Metadata" preserve="nothing" serialized="true" />
     <type fullname="Word" preserve="nothing" serialized="true" />
     <type fullname="Wordsmetadatum" preserve="nothing" serialized="true" />
-    <type fullname="ActivityInfo" preserve="nothing" serialized="true" />
-    <type fullname="IndieStudio.EnglishTracingBook.Game.ShapesManager/Shape" preserve="nothing" serialized="true" />
-    <type fullname="LetterDisplayColors" preserve="nothing" serialized="true" />
-    <type fullname="ShapeOptions" preserve="nothing" serialized="true" />
-    <type fullname="TracingSentenceData" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Hint" preserve="nothing" serialized="true" />
-    <type fullname="CardManager/CardData" preserve="nothing" serialized="true" />
-    <type fullname="SceneNavigator/SceneId" preserve="nothing" serialized="true" />
-    <type fullname="KKSpeech.SpeechRecognizerListener/AuthorizationCallback" preserve="nothing" serialized="true" />
-    <type fullname="KKSpeech.SpeechRecognizerListener/AvailabilityCallback" preserve="nothing" serialized="true" />
-    <type fullname="KKSpeech.SpeechRecognizerListener/ErrorCallback" preserve="nothing" serialized="true" />
-    <type fullname="KKSpeech.SpeechRecognizerListener/ResultCallback" preserve="nothing" serialized="true" />
-    <type fullname="KKSpeech.SpeechRecognizerListener/SupportedLanguagesCallback" preserve="nothing" serialized="true" />
-    <type fullname="TutorialStep" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.Dialogue.DialogueEntryConfig" preserve="nothing" serialized="true" />
-    <type fullname="MapUIPadding" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.gameinfra.controls.MultiValueToggleOption" preserve="nothing" serialized="true" />
-    <type fullname="LetterAsset" preserve="nothing" serialized="true" />
-    <type fullname="LettersDisplaySetting" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.LettersSliderTracingRound/TexturesData" preserve="nothing" serialized="true" />
-    <type fullname="GameInfra.LeaderBoard.LBRequest" preserve="nothing" serialized="true" />
-    <type fullname="GameInfra.LeaderBoard.LBTab" preserve="nothing" serialized="true" />
-    <type fullname="GameInfra.ParentControll/NumbWord" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.Round/InstructionData" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.NewMap.LevelIconEntry" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.NewMap.MapPath" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.NewMap.PathArea" preserve="nothing" serialized="true" />
-    <type fullname="ExamLocalStringByName" preserve="nothing" serialized="true" />
-    <type fullname="ExamScoreData" preserve="nothing" serialized="true" />
-    <type fullname="YouWinTextByScore" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.TestsByGrade" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.TestsManager/ContextTest" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.TestsManager/SpellingTest" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.TreasureIsland.CategoryData" preserve="nothing" serialized="true" />
+    <type fullname="CategoryGroupInfo" preserve="nothing" serialized="true" />
+    <type fullname="Civilization" preserve="nothing" serialized="true" />
+    <type fullname="IslandGroup" preserve="nothing" serialized="true" />
+    <type fullname="ObjectGroup" preserve="nothing" serialized="true" />
     <type fullname="ThirdActivityInfo" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.EggsActivityManager/DifficultySettings" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.Pipes.PipePathStructure" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.Feedback.ResultDef" preserve="nothing" serialized="true" />
-    <type fullname="AnimalDescriptionByLocal" preserve="nothing" serialized="true" />
-    <type fullname="AnimalInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DCameraFocus/View" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTheme/IconOverride" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTheme/LightingPreset" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTheme/RectSpec" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTheme/RoleSprite" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTzitzitFollow/Side" preserve="nothing" serialized="true" />
-    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.ReadingScorePanel/ScoreTile" preserve="nothing" serialized="true" />
-    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.RecordGuideCard/Look" preserve="nothing" serialized="true" />
-    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.RecordGuideCard/Texts" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.SubTaskAnswer" preserve="nothing" serialized="true" />
-    <type fullname="NamedSound" preserve="nothing" serialized="true" />
-    <type fullname="AwardTypeInfo" preserve="nothing" serialized="true" />
-    <type fullname="DailyGameTitle" preserve="nothing" serialized="true" />
-    <type fullname="SpriteInfo" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.StickerBook.StickerDefinition" preserve="nothing" serialized="true" />
-    <type fullname="ActivitiesByGrade" preserve="nothing" serialized="true" />
-    <type fullname="SoundRepositroy/NamedSound" preserve="nothing" serialized="true" />
+    <type fullname="SceneNavigator/SceneId" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.audiobook.AudiobookData" preserve="nothing" serialized="true" />
-    <type fullname="Configs.BotMatchSettings/BotJoinSlot" preserve="nothing" serialized="true" />
-    <type fullname="Configs.BotMatchSettings/DrawerSkill" preserve="nothing" serialized="true" />
-    <type fullname="Configs.BotMatchSettings/GuesserSkill" preserve="nothing" serialized="true" />
-    <type fullname="Configs.ScoreSettings" preserve="nothing" serialized="true" />
-    <type fullname="UI.Keyboard.CustomKeyLabel" preserve="nothing" serialized="true" />
-    <type fullname="UI.Keyboard.CustomKeyPrefabMapping" preserve="nothing" serialized="true" />
-    <type fullname="UI.Keyboard.KbCategoryStyle" preserve="nothing" serialized="true" />
-    <type fullname="UI.Keyboard.KbKeyOverride" preserve="nothing" serialized="true" />
-    <type fullname="UI.Keyboard.KbRowDef" preserve="nothing" serialized="true" />
-    <type fullname="ArenaStickerCatalog/StickerEntry" preserve="nothing" serialized="true" />
+    <type fullname="IndieStudio.EnglishTracingBook.Game.ShapesManager/Shape" preserve="nothing" serialized="true" />
+    <type fullname="LetterAsset" preserve="nothing" serialized="true" />
+    <type fullname="LetterDisplayColors" preserve="nothing" serialized="true" />
+    <type fullname="LettersDisplaySetting" preserve="nothing" serialized="true" />
+    <type fullname="ShapeOptions" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.LettersSliderTracingRound/TexturesData" preserve="nothing" serialized="true" />
+    <type fullname="MapUIPadding" preserve="nothing" serialized="true" />
+    <type fullname="KKSpeech.SpeechRecognizerListener/AuthorizationCallback" preserve="nothing" serialized="true" />
+    <type fullname="KKSpeech.SpeechRecognizerListener/AvailabilityCallback" preserve="nothing" serialized="true" />
+    <type fullname="KKSpeech.SpeechRecognizerListener/ErrorCallback" preserve="nothing" serialized="true" />
+    <type fullname="KKSpeech.SpeechRecognizerListener/ResultCallback" preserve="nothing" serialized="true" />
+    <type fullname="KKSpeech.SpeechRecognizerListener/SupportedLanguagesCallback" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.controls.MultiValueToggleOption" preserve="nothing" serialized="true" />
+    <type fullname="AnimalDescriptionByLocal" preserve="nothing" serialized="true" />
+    <type fullname="AnimalInfo" preserve="nothing" serialized="true" />
+    <type fullname="UIRefData/UITextElement" preserve="nothing" serialized="true" />
+    <type fullname="CategoryColorsInfo" preserve="nothing" serialized="true" />
+    <type fullname="ColorInfo" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.Frogger.FroggerGameManager/GameModeInstruction" preserve="nothing" serialized="true" />
+    <type fullname="SoundRepositroy/NamedSound" preserve="nothing" serialized="true" />
+    <type fullname="SpriteInfo" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.Round/InstructionData" preserve="nothing" serialized="true" />
+    <type fullname="TracingSentenceData" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DAudienceCategory" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DFaceSliderInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DItemInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DOutfitSlot" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DSubcategoryInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.Avatar3D.Avatar3DTabInfo" preserve="nothing" serialized="true" />
-    <type fullname="RacersConfigrations" preserve="nothing" serialized="true" />
-    <type fullname="RacersSettings" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.Frogger.FroggerGameManager/GameModeInstruction" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.SearchGameManager/CustomSpritesSizes" preserve="nothing" serialized="true" />
-    <type fullname="EventAssetsRepo/Event" preserve="nothing" serialized="true" />
+    <type fullname="Configs.BotMatchSettings/BotJoinSlot" preserve="nothing" serialized="true" />
+    <type fullname="Configs.BotMatchSettings/DrawerSkill" preserve="nothing" serialized="true" />
+    <type fullname="Configs.BotMatchSettings/GuesserSkill" preserve="nothing" serialized="true" />
+    <type fullname="Configs.DrawingSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.EndGameSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.LobbySettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.MessagesSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.PointsSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.PowerUpSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.ReportingSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.RoundEndSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.ScoreSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.SessionSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.StickerSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.TestingSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.TimingSettings" preserve="nothing" serialized="true" />
+    <type fullname="Configs.WordValidationSettings" preserve="nothing" serialized="true" />
+    <type fullname="UI.Keyboard.CustomKeyLabel" preserve="nothing" serialized="true" />
+    <type fullname="UI.Keyboard.CustomKeyPrefabMapping" preserve="nothing" serialized="true" />
+    <type fullname="UI.Keyboard.KbCategoryStyle" preserve="nothing" serialized="true" />
+    <type fullname="UI.Keyboard.KbKeyOverride" preserve="nothing" serialized="true" />
+    <type fullname="UI.Keyboard.KbRowDef" preserve="nothing" serialized="true" />
+    <type fullname="CardManager/CardData" preserve="nothing" serialized="true" />
     <type fullname="Cloud" preserve="nothing" serialized="true" />
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.DataCurrency/HINT_TYPE" preserve="nothing" serialized="true" />
     <type fullname="KaelmixStudioGameAssets.TemplateWordGuess.DataCurrency/HintType" preserve="nothing" serialized="true" />
@@ -868,22 +861,53 @@
     <type fullname="com.kideo.learn.english.DailyGames.DailyGamesUIResultData" preserve="nothing" serialized="true" />
     <type fullname="ActivityIdToSceneId" preserve="nothing" serialized="true" />
     <type fullname="DailyGameIcon" preserve="nothing" serialized="true" />
+    <type fullname="GameInfra.LeaderBoard.LBRequest" preserve="nothing" serialized="true" />
+    <type fullname="GameInfra.LeaderBoard.LBTab" preserve="nothing" serialized="true" />
+    <type fullname="ArenaStickerCatalog/StickerEntry" preserve="nothing" serialized="true" />
+    <type fullname="TutorialStep" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.Dialogue.AIModel" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.Dialogue.CharacterAssets" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.Dialogue.DialogueEntryConfig" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.Dialogue.Prompts" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.gameinfra.Dialogue.TextPricing" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.TreasureIsland.CategoryData" preserve="nothing" serialized="true" />
+    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.ReadingScorePanel/ScoreTile" preserve="nothing" serialized="true" />
+    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.RecordGuideCard/Look" preserve="nothing" serialized="true" />
+    <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.RecordGuideCard/Texts" preserve="nothing" serialized="true" />
+    <type fullname="ItemCostInfo" preserve="nothing" serialized="true" />
+    <type fullname="LocalizedSpriteInfo" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.SubTaskAnswer" preserve="nothing" serialized="true" />
+    <type fullname="EventAssetsRepo/Event" preserve="nothing" serialized="true" />
+    <type fullname="MapPool/MapPoolEntry" preserve="nothing" serialized="true" />
+    <type fullname="AwardTypeInfo" preserve="nothing" serialized="true" />
+    <type fullname="DailyGameTitle" preserve="nothing" serialized="true" />
+    <type fullname="NamedSound" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.StickerBook.StickerDefinition" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.CupTournament.TournamentFonts" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.CupTournament.TournamentTextStyle" preserve="nothing" serialized="true" />
+    <type fullname="ActivitiesByGrade" preserve="nothing" serialized="true" />
+    <type fullname="AnimatorInfo" preserve="nothing" serialized="true" />
+    <type fullname="CharacterData" preserve="nothing" serialized="true" />
+    <type fullname="ExamLocalStringByName" preserve="nothing" serialized="true" />
+    <type fullname="ExamScoreData" preserve="nothing" serialized="true" />
+    <type fullname="YouWinTextByScore" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.gameinfra.Dialogue.DialogueEntryInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.gameinfra.Dialogue.DialogueInfo" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.gameinfra.Dialogue.DialogueRole" preserve="nothing" serialized="true" />
-    <type fullname="Configs.DrawingSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.EndGameSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.LobbySettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.MessagesSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.PointsSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.PowerUpSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.ReportingSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.RoundEndSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.SessionSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.StickerSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.TestingSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.TimingSettings" preserve="nothing" serialized="true" />
-    <type fullname="Configs.WordValidationSettings" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.Pipes.PipePathStructure" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.Feedback.ResultDef" preserve="nothing" serialized="true" />
+    <type fullname="EnglishLevelDescription" preserve="nothing" serialized="true" />
+    <type fullname="GameInfra.ParentControll/NumbWord" preserve="nothing" serialized="true" />
+    <type fullname="LocalizationAssets" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.ActivityData" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.ActivityGeoData" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.SearchGameManager/CustomSpritesSizes" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.NewMap.LevelIconEntry" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.NewMap.MapPath" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.NewMap.PathArea" preserve="nothing" serialized="true" />
+    <type fullname="CutSceneData" preserve="nothing" serialized="true" />
+    <type fullname="DialogueEntryInfo" preserve="nothing" serialized="true" />
+    <type fullname="DialogueInfo" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="FrostweepGames.Plugins.WebGLFileBrowser.Examples.WebGlFileBrowserHandler" preserve="all" />
@@ -893,7 +917,6 @@
     <type fullname="AstarPath" preserve="all" />
     <type fullname="Pathfinding.AIDestinationSetter" preserve="all" />
     <type fullname="Pathfinding.AIPath" preserve="all" />
-    <type fullname="Pathfinding.FunnelModifier" preserve="all" />
     <type fullname="Pathfinding.Seeker" preserve="all" />
     <type fullname="Pathfinding.AstarColor" preserve="nothing" serialized="true" />
     <type fullname="Pathfinding.AstarData" preserve="nothing" serialized="true" />
@@ -970,9 +993,9 @@
     <type fullname="uLipSync.Profile" preserve="all" />
     <type fullname="uLipSync.uLipSync" preserve="all" />
     <type fullname="uLipSync.uLipSyncTexture" preserve="all" />
-    <type fullname="uLipSync.LipSyncUpdateEvent" preserve="nothing" serialized="true" />
     <type fullname="uLipSync.MfccCalibrationData" preserve="nothing" serialized="true" />
     <type fullname="uLipSync.MfccData" preserve="nothing" serialized="true" />
+    <type fullname="uLipSync.LipSyncUpdateEvent" preserve="nothing" serialized="true" />
     <type fullname="uLipSync.uLipSyncTexture/TextureInfo" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.2D.Animation.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -1013,20 +1036,22 @@
     <type fullname="UnityEngine.Localization.Tables.AssetTable" preserve="all" />
     <type fullname="UnityEngine.Localization.Tables.SharedTableData" preserve="all" />
     <type fullname="UnityEngine.Localization.Tables.StringTable" preserve="all" />
+    <type fullname="UnityEngine.Localization.Events.UnityEventString" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.LocalizedString" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.Tables.TableEntryReference" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.Tables.TableReference" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.LocalizedAudioClip" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.LocaleIdentifier" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Metadata.MetadataCollection" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Metadata.SmartFormatTag" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Tables.TableEntryData" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Localization.LocalizedString" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Localization.Tables.TableEntryReference" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Localization.Tables.TableReference" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Localization.Events.UnityEventString" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Localization.LocalizedAudioClip" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Metadata.AssetTypeMetadata" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Tables.DistributedUIDGenerator" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Tables.SharedTableData/SharedTableEntry" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.Events.UnityEventSprite" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Localization.LocalizedSprite" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.SmartFormat.PersistentVariables.StringVariable" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Localization.SmartFormat.PersistentVariables.VariableNameValuePair" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ProBuilder, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.ProBuilder.ProBuilderMesh" preserve="all" />
@@ -1037,24 +1062,6 @@
   </assembly>
   <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
-    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
-    <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.ClampedIntParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.ColorParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.MinFloatParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.TextureParameter" preserve="nothing" serialized="true" />
-  </assembly>
-  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="UnityEngine.Rendering.Universal.Bloom" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.Tonemapping" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
-    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.Universal.DownscaleParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.Universal.HDRACESPresetParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.Universal.NeutralRangeReductionModeParameter" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Rendering.Universal.TonemappingModeParameter" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
     <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
@@ -1072,6 +1079,9 @@
     <type fullname="TMPro.TMP_InputField" preserve="all" />
     <type fullname="TMPro.TMP_SpriteAsset" preserve="all" />
     <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Dropdown/DropdownEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Dropdown/OptionData" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Dropdown/OptionDataList" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_InputField/OnChangeEvent" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_InputField/SelectionEvent" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_InputField/SubmitEvent" preserve="nothing" serialized="true" />
@@ -1088,9 +1098,18 @@
     <type fullname="TMPro.TMP_GlyphValueRecord" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_SpriteCharacter" preserve="nothing" serialized="true" />
     <type fullname="TMPro.TMP_SpriteGlyph" preserve="nothing" serialized="true" />
-    <type fullname="TMPro.TMP_Dropdown/DropdownEvent" preserve="nothing" serialized="true" />
-    <type fullname="TMPro.TMP_Dropdown/OptionData" preserve="nothing" serialized="true" />
-    <type fullname="TMPro.TMP_Dropdown/OptionDataList" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Timeline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Timeline.ActivationPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.ActivationTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AnimationPlayableAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.AnimationTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.GroupTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.MarkerTrack" preserve="all" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset" preserve="all" />
+    <type fullname="UnityEngine.Timeline.MarkerList" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineAsset/EditorSettings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Timeline.TimelineClip" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
@@ -1099,8 +1118,9 @@
     <type fullname="UnityEngine.AI.NavMeshAgent" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
-    <type fullname="UnityEngine.Animation" preserve="all" />
     <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animations.ParentConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animations.PositionConstraint" preserve="all" />
     <type fullname="UnityEngine.Animator" preserve="all" />
     <type fullname="UnityEngine.AnimatorOverrideController" preserve="all" />
     <type fullname="UnityEngine.Avatar" preserve="all" />
@@ -1144,13 +1164,18 @@
     <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Events.UnityEvent`1[PuzzlePiece]" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.Events.UnityEvent`2[System.String,UnityEngine.Vector3]" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`1[System.Int32]" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`2[System.String,System.String]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[PuzzlePiece]" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`1[UnityEngine.GameObject]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`2[System.String,UnityEngine.Vector3]" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`1[System.String]" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.Events.UnityEvent`1[System.Boolean]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[CharacterAnimatorEvents/EventName]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[UnityEngine.AudioClip]" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.ParticleSystem" preserve="all" />
@@ -1161,7 +1186,6 @@
     <type fullname="UnityEngine.CapsuleCollider2D" preserve="all" />
     <type fullname="UnityEngine.CircleCollider2D" preserve="all" />
     <type fullname="UnityEngine.EdgeCollider2D" preserve="all" />
-    <type fullname="UnityEngine.FixedJoint2D" preserve="all" />
     <type fullname="UnityEngine.PhysicsMaterial2D" preserve="all" />
     <type fullname="UnityEngine.PolygonCollider2D" preserve="all" />
     <type fullname="UnityEngine.Rigidbody2D" preserve="all" />
@@ -1195,6 +1219,7 @@
     <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField" preserve="all" />
     <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
     <type fullname="UnityEngine.UI.Mask" preserve="all" />
     <type fullname="UnityEngine.UI.Outline" preserve="all" />
@@ -1208,22 +1233,25 @@
     <type fullname="UnityEngine.UI.Toggle" preserve="all" />
     <type fullname="UnityEngine.UI.ToggleGroup" preserve="all" />
     <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.EventSystems.EventTrigger/Entry" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.EventSystems.EventTrigger/TriggerEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/Entry" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/TriggerEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Toggle/ToggleEvent" preserve="nothing" serialized="true" />
-    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Dropdown/DropdownEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Dropdown/OptionData" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Dropdown/OptionDataList" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/EndEditEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/SubmitEvent" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Canvas" preserve="all" />
@@ -1233,6 +1261,7 @@
   <assembly fullname="UnityUIExtensions, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.UI.Extensions.FlowLayoutGroup" preserve="all" />
     <type fullname="UnityEngine.UI.Extensions.HorizontalScrollSnap" preserve="all" />
+    <type fullname="UnityEngine.UI.Extensions.NonDrawingGraphic" preserve="all" />
     <type fullname="UnityEngine.UI.Extensions.PaginationManager" preserve="all" />
     <type fullname="UnityEngine.UI.Extensions.ScrollSnap" preserve="all" />
     <type fullname="UnityEngine.UI.Extensions.ScrollSnapScrollbarHelper" preserve="all" />
@@ -1240,6 +1269,9 @@
     <type fullname="UnityEngine.UI.Extensions.ScrollSnapBase/SelectionChangeEndEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Extensions.ScrollSnapBase/SelectionChangeStartEvent" preserve="nothing" serialized="true" />
     <type fullname="UnityEngine.UI.Extensions.ScrollSnapBase/SelectionPageChangedEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UniWebView-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UniWebView" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.TextCoreFontEngineModule">
     <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
