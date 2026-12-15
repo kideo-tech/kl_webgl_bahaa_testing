@@ -20,6 +20,7 @@
     <type fullname="animationTargetScript" preserve="all" />
     <type fullname="AnimatorParamInitializer" preserve="all" />
     <type fullname="AppVersion" preserve="all" />
+    <type fullname="ArenaAttemptScoreBox" preserve="all" />
     <type fullname="ArenaChatAvoider" preserve="all" />
     <type fullname="ArenaChatController" preserve="all" />
     <type fullname="ArenaSpeechBubble" preserve="all" />
@@ -491,6 +492,21 @@
     <type fullname="KideoLandStartSceneController" preserve="all" />
     <type fullname="KideoLandStartSceneProfileName" preserve="all" />
     <type fullname="KKSpeech.SpeechRecognizerListener" preserve="all" />
+    <type fullname="KLBookMapCard" preserve="all" />
+    <type fullname="KLBookMapsScreen" preserve="all" />
+    <type fullname="KLHomeCoins" preserve="all" />
+    <type fullname="KLHomeComet" preserve="all" />
+    <type fullname="KLHomeCurveStrip" preserve="all" />
+    <type fullname="KLHomeDottedLine" preserve="all" />
+    <type fullname="KLHomeFitStage" preserve="all" />
+    <type fullname="KLHomeFollowRect" preserve="all" />
+    <type fullname="KLHomeMotion" preserve="all" />
+    <type fullname="KLHomeNikudCaption" preserve="all" />
+    <type fullname="KLHomePanels" preserve="all" />
+    <type fullname="KLHomePlayerCard" preserve="all" />
+    <type fullname="KLHomePress" preserve="all" />
+    <type fullname="KLHomeRing" preserve="all" />
+    <type fullname="KLHomeShowWith" preserve="all" />
     <type fullname="LandingPageController" preserve="all" />
     <type fullname="LastAttemptPopup" preserve="all" />
     <type fullname="LBActivityIcon" preserve="all" />
@@ -876,13 +892,15 @@
     <type fullname="voca_tooki_infra.Modules.Tasks.Scripts.RecordGuideCard/Texts" preserve="nothing" serialized="true" />
     <type fullname="ItemCostInfo" preserve="nothing" serialized="true" />
     <type fullname="LocalizedSpriteInfo" preserve="nothing" serialized="true" />
+    <type fullname="KLBookMapsScreen/MapArt" preserve="nothing" serialized="true" />
+    <type fullname="AwardTypeInfo" preserve="nothing" serialized="true" />
+    <type fullname="DailyGameTitle" preserve="nothing" serialized="true" />
+    <type fullname="KLHomeRing/Item" preserve="nothing" serialized="true" />
+    <type fullname="NamedSound" preserve="nothing" serialized="true" />
+    <type fullname="com.kideo.learn.english.StickerBook.StickerDefinition" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.SubTaskAnswer" preserve="nothing" serialized="true" />
     <type fullname="EventAssetsRepo/Event" preserve="nothing" serialized="true" />
     <type fullname="MapPool/MapPoolEntry" preserve="nothing" serialized="true" />
-    <type fullname="AwardTypeInfo" preserve="nothing" serialized="true" />
-    <type fullname="DailyGameTitle" preserve="nothing" serialized="true" />
-    <type fullname="NamedSound" preserve="nothing" serialized="true" />
-    <type fullname="com.kideo.learn.english.StickerBook.StickerDefinition" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.CupTournament.TournamentFonts" preserve="nothing" serialized="true" />
     <type fullname="com.kideo.learn.english.CupTournament.TournamentTextStyle" preserve="nothing" serialized="true" />
     <type fullname="ActivitiesByGrade" preserve="nothing" serialized="true" />
